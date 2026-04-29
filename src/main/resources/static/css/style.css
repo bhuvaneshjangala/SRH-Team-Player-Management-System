@@ -1,0 +1,83 @@
+:root {
+    --srh-orange: #FF6600;
+    --srh-black: #000000;
+    --srh-white: #FFFFFF;
+    --srh-gray: #f4f4f4;
+}
+
+body {
+    background-color: var(--srh-gray);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.bg-srh-orange {
+    background-color: var(--srh-orange) !important;
+}
+
+.text-srh-orange {
+    color: var(--srh-orange) !important;
+}
+
+.btn-srh-orange {
+    background-color: var(--srh-orange);
+    color: var(--srh-white);
+    border: none;
+}
+
+.btn-srh-orange:hover {
+    background-color: #e65c00;
+    color: var(--srh-white);
+}
+
+.btn-srh-outline {
+    background-color: transparent;
+    color: var(--srh-orange);
+    border: 1px solid var(--srh-orange);
+}
+
+.btn-srh-outline:hover {
+    background-color: var(--srh-orange);
+    color: var(--srh-white);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background-color: var(--srh-black);
+    color: var(--srh-orange);
+    border-bottom: 3px solid var(--srh-orange);
+    border-radius: 10px 10px 0 0 !important;
+    font-weight: bold;
+}
+
+.table th {
+    background-color: var(--srh-black);
+    color: var(--srh-white);
+}
+
+.form-label {
+    font-weight: 500;
+    color: var(--srh-black);
+}
+
+footer {
+    background-color: var(--srh-black);
+    color: var(--srh-white);
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 3px solid var(--srh-orange);
+}
