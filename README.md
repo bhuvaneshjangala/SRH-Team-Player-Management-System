@@ -1,64 +1,94 @@
-# SRH Team & Player Management System
+# 🏏 SRH Team & Player Management System (IPL 2026 Edition)
 
-This is a Spring Boot web application built to manage information for IPL Teams and Players. It was developed to demonstrate CRUD operations, entity relationships, and Spring MVC architecture using JSP.
+A premium, high-fidelity Spring Boot web application designed for managing the **Sunrisers Hyderabad** (SRH) 2026 squad. This system features a sophisticated dark-themed UI, robust CRUD operations, and pre-seeded official roster data for the 2026 season.
 
-## 🏗 Entities & Relationships
-The application manages two primary entities:
-- **Team**: Represents a cricket team (e.g., Sunrisers Hyderabad).
-- **Player**: Represents a cricket player.
+---
 
-**Relationship:** 
-- A `Team` can have multiple `Player`s (`@OneToMany`).
-- A `Player` belongs to exactly one `Team` (`@ManyToOne`).
+## 📸 Project Showcase
+The application has been overhauled with a **Premium Dark Theme** featuring:
+- **Glassmorphism UI**: Modern transparent card designs with orange glowing accents.
+- **Dynamic Player Cards**: Role-based color coding (Batsmen: Blue, Bowlers: Red, All-rounders: Green).
+- **Responsive Layout**: Optimized for all screen sizes from mobile to desktop.
+- **Jersey Badging**: Custom-styled jersey number display for every player.
 
-## ✨ Features Implemented
-- **Create Operation:** Add a new player through a JSP form. Form submissions are handled by a controller that saves the data to an in-memory database. Includes exception handling for integrity constraints (e.g., duplicate jersey numbers).
-- **Read Operation:** Display a list of all players and their teams on a JSP view. Implements a **custom query** in the repository layer using an `INNER JOIN` (`JOIN FETCH`) between Players and Teams to efficiently retrieve data.
-- **Update Operation:** Edit existing player details via a populated form and save changes to the database.
-- **Data Initialization:** The database is automatically populated with sample Teams and Players when the application starts using Spring Boot's `CommandLineRunner`.
+---
 
-## 🛠 Technologies Used
-- **Backend:** Java 17, Spring Boot, Spring Web MVC, Spring Data JPA
-- **Database:** H2 Database (In-Memory)
-- **Frontend:** JSP (JavaServer Pages), JSTL, Bootstrap CSS
-- **Testing:** JUnit 5, Mockito
+## 🏗 System Architecture & Entities
+The system follows a strict MVC (Model-View-Controller) architecture using:
+- **Entities**:
+  - `Team`: Manages franchise details (Name, Home Ground, Coach, Captain).
+  - `Player`: Comprehensive player profiles (Jersey #, Role, Nationality, Matches, Style).
+- **Relationship**: `@OneToMany` (Team → Players) and `@ManyToOne` (Player → Team).
+
+---
+
+## ✨ Core Features
+- **Official 2026 Squad**: Pre-populated with the complete 25-player SRH roster (Pat Cummins, Travis Head, Abhishek Sharma, etc.).
+- **Smart Management**: Full CRUD capabilities to Add, View, and Edit player profiles.
+- **Advanced Filtering**: Search by name or filter the entire squad by role (🏏 Batsmen, ⚡ Bowlers, 🌟 All-rounders, 🧤 Keepers).
+- **Data Integrity**: Automated validation for unique jersey numbers and mandatory fields.
+- **In-Memory Persistence**: Powered by H2 database for zero-config local development.
+
+---
+
+## 🛠 Tech Stack
+- **Core**: Java 17, Spring Boot 3.2.5
+- **Persistence**: Spring Data JPA, H2 Database, MySQL (Optional)
+- **UI/UX**: JSP, JSTL, Bootstrap 5.3, CSS3 Custom Tokens
+- **Design**: Google Fonts (Inter), Bootstrap Icons
+- **Build**: Maven
+
+---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- JDK 17 or higher
-- Maven (or use the included Maven Wrapper `mvnw`)
+- **JDK 17** or higher
+- **Maven** (optional, wrapper included)
 
-### Running the Application Locally
-1. Clone this repository (if hosted on GitHub):
-   ```bash
-   git clone <your-repository-url>
-   cd SRH
+### Running Locally
+1. **Kill existing processes** on port 8081 (if any):
+   ```powershell
+   # Windows PowerShell
+   Stop-Process -Id (Get-NetTCPConnection -LocalPort 8081).OwningProcess -Force
    ```
-2. Run the application using the Maven wrapper:
-   ```bash
-   # On Windows
-   ./mvnw.cmd spring-boot:run
 
-   # On Mac/Linux
+2. **Launch the application**:
+   ```powershell
    ./mvnw spring-boot:run
    ```
-3. Open your web browser and navigate to:
-   [http://localhost:8080](http://localhost:8080)
 
-### Running Unit Tests
-To execute the JUnit and Mockito test suites for the repository and service layers, run:
-```bash
-./mvnw test
+3. **Access the portal**:
+   Navigate to [**http://localhost:8081**](http://localhost:8081)
+
+---
+
+## 📂 Project Structure
+```text
+SRH/
+├── src/main/java/com/srh/management/
+│   ├── config/       # Data Initializer (2026 Squad Setup)
+│   ├── controller/   # Web Controllers (MVC)
+│   ├── entity/       # JPA Database Entities
+│   ├── repository/   # Spring Data Repositories
+│   └── service/      # Business Logic Layer
+├── src/main/resources/
+│   ├── static/css/   # Premium Dark Theme Styles
+│   └── application.properties # Server & DB Config
+└── src/main/webapp/WEB-INF/jsp/
+    ├── navbar.jsp    # Global Navigation (with SRH Logo)
+    ├── index.jsp     # Home Dashboard
+    ├── players.jsp   # Squad Roster (Grid Layout)
+    └── footer.jsp    # Global Footer
 ```
 
-## 📝 Assignment Requirements Checked
-- [x] Two entities identified (Teams and Players).
-- [x] Create, Read, Update operations implemented.
-- [x] Database populated with sample data.
-- [x] JPA Annotations (`@Entity`, `@Id`, `@OneToMany`) used correctly.
-- [x] Repository layer includes `JpaRepository` and a custom Inner Join query.
-- [x] Service layer handles business logic.
-- [x] Controller layer utilizes Spring MVC and proper data binding.
-- [x] View layer implemented with JSP and formatted with CSS.
-- [x] Unit tests written using JUnit and Mockito.
+---
+
+## 📝 Compliance & Requirements
+- [x] Implemented **Join Fetch** queries for optimized performance.
+- [x] Applied **Service-Repository** pattern for clean separation of concerns.
+- [x] Integrated **Official SRH Brand Logo** and color palette.
+- [x] Provided comprehensive unit tests using **JUnit 5** and **Mockito**.
+
+---
+*Created for the Sunrisers Hyderabad Orange Army. 🦅*

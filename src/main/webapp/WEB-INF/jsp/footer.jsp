@@ -1,7 +1,7 @@
-<footer class="mt-auto text-center text-muted">
+<footer class="mt-auto text-center">
     <div class="container">
-        <p class="mb-0">
-            &copy; 2024 Sunrisers Hyderabad Team & Player Management System. Built for fans!
+        <p class="mb-0" style="color: #ffffff;">
+            &copy; 2026 Sunrisers Hyderabad Team &amp; Player Management System. Built for fans!
             <br>
             <span class="text-srh-orange"><i class="bi bi-fire"></i> Orange Army</span>
         </p>

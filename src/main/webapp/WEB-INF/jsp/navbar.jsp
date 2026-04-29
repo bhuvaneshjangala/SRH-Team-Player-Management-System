@@ -17,8 +17,9 @@
 
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-warning border-3" style="border-color: #FF6600 !important;">
     <div class="container">
-        <a class="navbar-brand text-srh-orange" href="/">
-            <i class="bi bi-shield-shaded"></i> SRH Management
+        <a class="navbar-brand text-srh-orange d-flex align-items-center" href="/">
+            <img src="https://static.vecteezy.com/system/resources/previews/075/244/941/non_2x/sunrisers-hyderabad-logo-srh-logo-icon-on-transparent-background-free-png.png" alt="SRH Logo" width="40" height="40" class="me-2">
+            SRH Management
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
