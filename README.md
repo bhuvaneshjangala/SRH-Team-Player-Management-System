@@ -65,7 +65,7 @@ The system follows a strict MVC (Model-View-Controller) architecture using:
 
 ## 📂 Project Structure
 ```text
-SRH/
+SRH-Team-Player-Management-System/
 ├── src/main/java/com/srh/management/
 │   ├── config/       # Data Initializer (2026 Squad Setup)
 │   ├── controller/   # Web Controllers (MVC)
