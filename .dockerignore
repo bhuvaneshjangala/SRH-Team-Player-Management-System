@@ -1,0 +1,10 @@
+target/
+*.log
+.git/
+.mvn/
+.vscode/
+mvnw
+mvnw.cmd
+Dockerfile
+.dockerignore
+README.md
